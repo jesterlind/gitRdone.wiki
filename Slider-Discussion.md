@@ -1,6 +1,12 @@
 Welcome to the gitRdone wiki!
 # CodePen.io Resources
 
+***
+
+This area is a discussion area and showcase of potential pieces that we can integrate into the main page.
+Keep in mind that whatever slide we use will have to look good when using vertical images across a horizontal block.
+
+
 ## Bootstrap Carousel w/ Animated Caption
 A pen by: M.Satrya
 [Bootstrap Carousel w/ Animated Caption](http://codepen.io/satrya/pen/NqdyNe)

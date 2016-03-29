@@ -12,6 +12,10 @@ A pen by: M.Satrya
 
 [Bootstrap Carousel w/ Animated Caption](http://codepen.io/satrya/pen/NqdyNe)
 
+Great variety of animation.
+Pure CSS FTW!
+
+
 ***
 
 ## Simple JQuery Slideshow

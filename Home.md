@@ -4,6 +4,7 @@ Welcome to the gitRdone wiki!
 
 ## Banner Coding
 ### HTML Modification
+Put basic html code into the index.html file to act as a sandbox.
 ### CSS Modification
 
 ## Banner Design

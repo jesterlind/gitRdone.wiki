@@ -5,6 +5,7 @@ Welcome to the gitRdone wiki!
 ## Banner Coding
 ### HTML Modification
 Put basic html code into the index.html file to act as a sandbox.
+Complete March 29th, 2016
 ### Implement CSS carousel
 
 ### Convert to scss

@@ -1,0 +1,1 @@
+The other "Jester Lind" (not "jesterlind") is the result of an automation script that I implemented in order to link our Google Drive folder to our GitHub repository.

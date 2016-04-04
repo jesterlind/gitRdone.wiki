@@ -11,4 +11,6 @@ Put basic html code into the index.html file to act as a sandbox.
 
 ## Banner Design
 ### Photoshop Design
+Completed March 31st, 2016
 ### Upload to server
+Completed April 2nd, 2016
